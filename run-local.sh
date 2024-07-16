@@ -1,0 +1,1 @@
+docker run -e APP_ENV=development --rm -p 4567:4567 -v $(pwd):/wiki gollumwiki/gollum:5.3
