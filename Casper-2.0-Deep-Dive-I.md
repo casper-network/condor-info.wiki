@@ -1,5 +1,3 @@
-# Casper 2.0 Deep Dive I
-
 ## Introduction
 
 Condor is the code name given to version 2.0 of the Casper platform, it represents a significant upgrade with a slew of new features accompanied by innumerable  optimisations & improvements.  This is the first article in an extended series that aims to provide a high to medium level insight into the extensive work that has gone into the Condor release.  By the end of the series, the astute reader should have gained a fairly deep understanding of the Casper 2.0 platform.  Ideally they will be ready to take on the challenge of contributing to the platform as either an operator, a DApp developer and/or a core contributor.  
