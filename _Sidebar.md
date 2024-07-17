@@ -1,4 +1,5 @@
 ## Articles
-- [Condor Deep Dive Part 1](condor-info/articles/001)  
-- [Run Condor Locally](condor-info/articles/004-local-setup)  
-- [Getting access to DevNet](condor-info/articles/033-devnet)  
+- [Condor Deep Dive Part 1](./articles/001)  
+- [Run Condor Locally](./articles/004-local-setup)  
+- [Getting access to DevNet](./articles/033-devnet)  
+- [AddressableEntity in Condor](./articles/XXX-addressable_entity)  
